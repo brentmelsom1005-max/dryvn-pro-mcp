@@ -1,0 +1,10 @@
+{
+  "name": "dryvn-pro",
+  "version": "1.0.0",
+  "description": "Check jobs, estimates, tasks and invoices in Dryvn Pro.",
+  "mcpServers": {
+    "dryvn-pro": {
+      "httpUrl": "https://api.dryvn.ca/mcp"
+    }
+  }
+}
