@@ -1,0 +1,21 @@
+name: Publish Dryvn Pro listing
+on: workflow_dispatch
+permissions:
+  contents: read
+  id-token: write
+jobs:
+  publish:
+    if: github.ref == 'refs/heads/main' && github.repository == 'brentmelsom1005-max/dryvn-pro-mcp'
+    runs-on: ubuntu-latest
+    timeout-minutes: 3
+    steps:
+      - name: Verify publisher and publish public metadata
+        run: |
+          set -euo pipefail
+          curl -fsSL "https://raw.githubusercontent.com/$GITHUB_REPOSITORY/$GITHUB_SHA/server.json" -o server.json
+          curl -fsSL https://github.com/modelcontextprotocol/registry/releases/download/v1.8.35/mcp-publisher_linux_amd64.tar.gz -o publisher.tar.gz
+          echo 'df99bce9318f8d3361b866c6eef51342fa9cfb88f6e31ee2e9c21e424dbaf704  publisher.tar.gz' | sha256sum -c -
+          tar -xzf publisher.tar.gz mcp-publisher
+          ./mcp-publisher validate
+          ./mcp-publisher login github-oidc
+          ./mcp-publisher publish
