@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "dryvn-pro": {
+      "type": "http",
+      "url": "https://api.dryvn.ca/mcp"
+    }
+  }
+}
