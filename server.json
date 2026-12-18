@@ -3,7 +3,7 @@
   "name": "io.github.brentmelsom1005-max/dryvn-pro",
   "title": "Dryvn Pro",
   "description": "Check jobs, estimates, tasks and invoices for trades and contractors in Dryvn Pro.",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "websiteUrl": "https://dryvn.ca/",
   "repository": {
     "url": "https://github.com/brentmelsom1005-max/dryvn-pro-mcp",
@@ -13,6 +13,15 @@
     {
       "type": "streamable-http",
       "url": "https://api.dryvn.ca/mcp"
+    }
+  ],
+  "icons": [
+    {
+      "src": "https://dryvn.ca/__l5e/assets-v1/38c120d2-2ee6-45a8-b28a-3639ae85c0fc/dryvn-avatar-512-white.png",
+      "mimeType": "image/png",
+      "sizes": [
+        "512x512"
+      ]
     }
   ]
 }
