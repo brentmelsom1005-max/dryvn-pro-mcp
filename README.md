@@ -1,6 +1,6 @@
 # Dryvn Pro MCP
 
-[![Listed on Best MCP](https://bestmcp.it/badge/listed.svg)](https://bestmcp.it/) [![Listed on HookMCP](https://hookmcp.com/badge.svg)](https://hookmcp.com) · [Glama connector](https://glama.ai/mcp/connectors/io.github.brentmelsom1005-max/dryvn-pro)
+[![Listed on Best MCP](https://bestmcp.it/badge/listed.svg)](https://bestmcp.it/) [![Listed on HookMCP](https://hookmcp.com/badge.svg)](https://hookmcp.com) [![Featured on TrustedMCP](https://trustedmcp.io/badge/s/fxsjmuubok7czwqllsvg.svg)](https://trustedmcp.io/l/fxsjmuubok7czwqllsvg) · [Glama connector](https://glama.ai/mcp/connectors/io.github.brentmelsom1005-max/dryvn-pro)
 
 Connect an AI assistant to your Dryvn Pro workspace to check jobs, estimates, crew tasks and invoices for a trades business.
 
