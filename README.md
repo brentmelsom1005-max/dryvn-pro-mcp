@@ -6,13 +6,29 @@ Connect an AI assistant to your Dryvn Pro workspace to check jobs, estimates, cr
 
 ## Connect
 
-1. Use an existing [Dryvn Pro account](https://www.mydryvnpro.com/). Learn about the service at [Dryvn AI](https://dryvn.ca/).
-2. In a client that supports remote MCP over Streamable HTTP and OAuth, add **Dryvn Pro** with this server URL:
+**New to Dryvn Pro?** [Start a free 30-day trial](https://www.mydryvnpro.com/signup). No card is required. Finish email and phone verification and set up your business before connecting. If you already have a workspace, [sign in](https://www.mydryvnpro.com/) with that account.
 
-   `https://api.dryvn.ca/mcp`
+1. In your AI assistant, add a remote MCP server named **Dryvn Pro**. Your assistant must support Streamable HTTP and OAuth.
+2. Copy this address into the server URL field.
 
-3. Sign in with Dryvn, check the workspace and requested permissions, and authorize only the access you need. A direct browser request without authorization returns HTTP 401.
-4. Start with a read-only question. Review the response against your records before taking action.
+   ```text
+   https://api.dryvn.ca/mcp
+   ```
+
+3. Sign in with Dryvn, check the workspace and requested permissions, and authorize only the access you need.
+4. Ask **“Which jobs are on my list?”** A successful response with no jobs is normal for a new workspace.
+
+Seeing `MCP_AUTH_REQUIRED` in a browser? Paste the address into your assistant’s connector settings. If the request expires during signup, finish setting up your account, then restart the connection from your assistant and sign in with the same account.
+
+## Create your first invoice
+
+Add a job in Dryvn Pro or choose an existing one. In **Invoices**, select **New invoice**, choose the job, enter the work and prices, then select **Create invoice**. Check the draft before sending it.
+
+If your assistant offers invoice drafting, you can also ask it to prepare a draft for a specific job. The owner must approve the request in Dryvn. Check pending approvals and existing drafts before retrying. Saving a draft does not send it to the customer.
+
+## Continue after your trial
+
+The workspace owner can open **Billing** in Dryvn Pro to review the price, billing period and first charge date before subscribing. Check your subscription status in Billing after checkout. If the status is unclear, check for a receipt before trying again.
 
 ## Try these questions
 
