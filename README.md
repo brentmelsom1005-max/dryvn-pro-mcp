@@ -18,7 +18,9 @@ Connect an AI assistant to your Dryvn Pro workspace to check jobs, estimates, cr
 3. Sign in with Dryvn, check the workspace and requested permissions, and authorize only the access you need.
 4. Ask **“Which jobs are on my list?”** A successful response with no jobs is normal for a new workspace.
 
-Seeing `MCP_AUTH_REQUIRED` in a browser? Paste the address into your assistant’s connector settings. If the request expires during signup, finish setting up your account, then restart the connection from your assistant and sign in with the same account.
+Seeing `MCP_AUTH_REQUIRED` in a browser? Paste the address into your assistant’s connector settings.
+
+**Already started signup from your assistant?** Keep the original Dryvn tab open. If your verification email opens another tab, finish signup and return to the original tab to review access. If you see only **Connected apps** or the request expires, start the connection again from your assistant and sign in with the same account. You don’t need another workspace.
 
 ## Create your first invoice
 
