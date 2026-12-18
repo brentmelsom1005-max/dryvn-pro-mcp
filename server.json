@@ -2,8 +2,8 @@
   "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
   "name": "io.github.brentmelsom1005-max/dryvn-pro",
   "title": "Dryvn Pro",
-  "description": "Check jobs, estimates, tasks and invoices for trades and contractors in Dryvn Pro.",
-  "version": "1.0.1",
+  "description": "Check jobs, schedules and unpaid invoices. Draft quotes and follow-ups for your trades business.",
+  "version": "1.0.2",
   "websiteUrl": "https://dryvn.ca/",
   "repository": {
     "url": "https://github.com/brentmelsom1005-max/dryvn-pro-mcp",

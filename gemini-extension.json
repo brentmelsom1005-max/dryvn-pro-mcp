@@ -1,7 +1,7 @@
 {
   "name": "dryvn-pro",
-  "version": "1.0.0",
-  "description": "Check jobs, estimates, tasks and invoices in Dryvn Pro.",
+  "version": "1.0.1",
+  "description": "Check jobs, schedules and unpaid invoices. Draft quotes and follow-ups for your trades business.",
   "mcpServers": {
     "dryvn-pro": {
       "httpUrl": "https://api.dryvn.ca/mcp"
