@@ -6,6 +6,8 @@ Connect an AI assistant to your Dryvn Pro workspace to check jobs, estimates, cr
 
 ## Connect
 
+Dryvn Pro runs online. You do not need to download a ZIP or install software from this repository.
+
 **New to Dryvn Pro?** [Start a free 30-day trial](https://www.mydryvnpro.com/signup). No card is required. Finish email and phone verification and set up your business before connecting. If you already have a workspace, [sign in](https://www.mydryvnpro.com/) with that account.
 
 1. In your AI assistant, add a remote MCP server named **Dryvn Pro**. Your assistant must support Streamable HTTP and OAuth.
@@ -47,5 +49,9 @@ This is a hosted service from Dryvn AI Inc. Access requires a Dryvn account. You
 
 This repository contains public connection metadata and documentation only. It does not contain the hosted application source or any business records.
 
-For connection help, contact [Dryvn AI](https://dryvn.ca/).
+## Need help connecting?
+
+If a request fails, try one question at a time. If you asked Dryvn to save a change, check the workspace before retrying so you do not create it twice.
+
+[Email Dryvn support](mailto:support@dryvn.ca?subject=Dryvn%20Pro%20MCP%20connection%20help) or visit [Contact Dryvn](https://www.dryvn.ca/contact). Tell us which assistant you used, what step failed, the approximate time and time zone, and any error text with private details removed. Never include passwords, sign-in links, authorization codes, customer records or payment details.
 
