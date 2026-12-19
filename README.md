@@ -6,7 +6,7 @@
 
 Before you leave the job site, ask *“Which estimates still need a follow-up?”* Pick one and ask for a draft message. You can review the wording before you contact the customer.
 
-[Start a 30-day trial](https://www.mydryvnpro.com/signup) · [Sign in](https://www.mydryvnpro.com/) · [Watch the 9-second mobile demo](https://www.dryvn.ca/__l5e/assets-v1/17f9af75-d19e-49e3-b1c0-d9b53703099b/pro-dashboard-sample-workspace.mp4) · [Get help](https://www.dryvn.ca/contact)
+[Start a 30-day trial](https://www.mydryvnpro.com/signup) · [Sign in](https://www.mydryvnpro.com/) · [Watch the 9-second mobile demo](https://www.dryvn.ca/__l5e/assets-v1/17f9af75-d19e-49e3-b1c0-d9b53703099b/pro-dashboard-sample-workspace.mp4) · [Get help](https://www.dryvn.ca/contact) · [ToolIndex](https://toolindex.org/)
 
 [![Dryvn Pro sample workspace with active jobs and estimates](https://www.dryvn.ca/__l5e/assets-v1/fc76f5ab-5c24-4e46-90fa-2a328eca3321/dashboard-overview.webp)](https://www.dryvn.ca/__l5e/assets-v1/17f9af75-d19e-49e3-b1c0-d9b53703099b/pro-dashboard-sample-workspace.mp4)
 
@@ -78,4 +78,4 @@ If a request fails, try one question at a time. If you asked Dryvn to save a cha
 
 ## Directory links
 
-[![Best MCP](https://bestmcp.it/badge/listed.svg)](https://bestmcp.it/) [![HookMCP](https://hookmcp.com/badge.svg)](https://hookmcp.com) [![TrustedMCP](https://trustedmcp.io/badge/s/fxsjmuubok7czwqllsvg.svg)](https://trustedmcp.io/l/fxsjmuubok7czwqllsvg) · [ToolIndex](https://toolindex.org/) · [Glama connector](https://glama.ai/mcp/connectors/io.github.brentmelsom1005-max/dryvn-pro) · [AllMCPs](https://allmcps.com/mcp/dryvn-pro)
+[![Best MCP](https://bestmcp.it/badge/listed.svg)](https://bestmcp.it/) [![HookMCP](https://hookmcp.com/badge.svg)](https://hookmcp.com) [![TrustedMCP](https://trustedmcp.io/badge/s/fxsjmuubok7czwqllsvg.svg)](https://trustedmcp.io/l/fxsjmuubok7czwqllsvg) · [Glama connector](https://glama.ai/mcp/connectors/io.github.brentmelsom1005-max/dryvn-pro) · [AllMCPs](https://allmcps.com/mcp/dryvn-pro)
