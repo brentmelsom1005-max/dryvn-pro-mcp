@@ -86,6 +86,8 @@ If a field is unavailable, ask the assistant to mark it unknown. Check the job f
 
 ### Feedback for developers
 
+**Did the invoice example help you catch a payment mistake?** We’re working toward our first 100 GitHub stars. If you found the guide useful, click **Star** at the top of this repository to save it and help other developers find it.
+
 Building an MCP client? Try the three fictional invoices above in a test workspace. Does your client keep the $425 out of the overdue total? [Tell us where the setup or calculation was unclear](mailto:support@dryvn.ca?subject=Dryvn%20MCP%20invoice%20example). Include the client name and a redacted result. Leave out customer data and sign-in details.
 
 [Dryvn Pro on MCP Toplist](https://mcptoplist.com/server/io.github.brentmelsom1005-max%2Fdryvn-pro)
