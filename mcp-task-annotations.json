@@ -1,0 +1,32 @@
+{
+  "description": "Selected Dryvn Pro MCP task definitions, December 20, 2026. Source excerpt limited to names and annotations. Availability depends on access and client. This is not a live response or a full inventory.",
+  "tools": [
+    {
+      "name": "dryvn_prepare_task",
+      "annotations": {
+        "readOnlyHint": true,
+        "destructiveHint": false,
+        "idempotentHint": true,
+        "openWorldHint": false
+      }
+    },
+    {
+      "name": "dryvn_create_task",
+      "annotations": {
+        "readOnlyHint": false,
+        "destructiveHint": false,
+        "idempotentHint": true,
+        "openWorldHint": false
+      }
+    },
+    {
+      "name": "dryvn_transition_task",
+      "annotations": {
+        "readOnlyHint": false,
+        "destructiveHint": true,
+        "idempotentHint": true,
+        "openWorldHint": false
+      }
+    }
+  ]
+}
