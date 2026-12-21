@@ -1,4 +1,3 @@
-<!-- READY — PENDING LIVE GLAMA GREEN -->
 # Dryvn Pro MCP
 
 [![Dryvn Pro MCP connector](https://glama.ai/mcp/connectors/io.github.brentmelsom1005-max/dryvn-pro/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.brentmelsom1005-max/dryvn-pro)
