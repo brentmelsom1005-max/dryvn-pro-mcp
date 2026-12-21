@@ -1,7 +1,7 @@
 {
   "name": "dryvn-pro",
   "version": "1.0.1",
-  "description": "Check jobs, schedules and unpaid invoices. Draft quotes and follow-ups for your trades business.",
+  "description": "AI business management software for trades, contractors and small businesses. Connect via MCP.",
   "mcpServers": {
     "dryvn-pro": {
       "httpUrl": "https://api.dryvn.ca/mcp"

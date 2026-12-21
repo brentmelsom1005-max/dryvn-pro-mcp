@@ -1,12 +1,24 @@
 <img src="https://dryvn.ca/__l5e/assets-v1/38c120d2-2ee6-45a8-b28a-3639ae85c0fc/dryvn-avatar-512-white.png" width="82" height="82" alt="Dryvn AI">
 
-# Dryvn Pro for MCP
+# Dryvn Pro — AI Business Management Software for Trades, Contractors & Small Businesses
 
-**Ask your AI assistant about the jobs, estimates and invoices in your Dryvn Pro workspace.**
+Stop losing money on forgotten extras, missed follow-ups and work that never made it onto an invoice.
+
+Dryvn Pro brings customers, estimates, jobs, crew scheduling, invoicing and business operations together in one place.
+
+Connect your AI assistant through MCP and manage your business through everyday conversation.
+
+Built for contractors, tradespeople and small business owners who want their evenings and weekends back.
+
+**Try Dryvn Pro free for 30 days. No credit card required.**
+
+[Dryvn.ca](https://www.dryvn.ca/)
+
+## Connect your AI assistant through MCP
 
 Before you leave the job site, ask *“Which estimates still need a follow-up?”* Pick one and ask for a draft message. You can review the wording before you contact the customer.
 
-[Start a 30-day trial](https://www.mydryvnpro.com/signup) · [Sign in](https://www.mydryvnpro.com/) · [Watch the 9-second mobile demo](https://www.dryvn.ca/__l5e/assets-v1/17f9af75-d19e-49e3-b1c0-d9b53703099b/pro-dashboard-sample-workspace.mp4) · [Get help](https://www.dryvn.ca/contact)
+[Start your free trial](https://www.mydryvnpro.com/signup) · [Sign in](https://www.mydryvnpro.com/) · [Watch the 9-second mobile demo](https://www.dryvn.ca/__l5e/assets-v1/17f9af75-d19e-49e3-b1c0-d9b53703099b/pro-dashboard-sample-workspace.mp4) · [Get help](https://www.dryvn.ca/contact)
 
 [![Dryvn Pro sample workspace with active jobs and estimates](https://www.dryvn.ca/__l5e/assets-v1/fc76f5ab-5c24-4e46-90fa-2a328eca3321/dashboard-overview.webp)](https://www.dryvn.ca/__l5e/assets-v1/17f9af75-d19e-49e3-b1c0-d9b53703099b/pro-dashboard-sample-workspace.mp4)
 
