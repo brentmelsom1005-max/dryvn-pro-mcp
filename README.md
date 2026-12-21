@@ -49,6 +49,47 @@ Seeing `MCP_AUTH_REQUIRED` in a browser? Paste the address into your assistant�
 
 **Already started signup from your assistant?** Keep the original Dryvn tab open. If your verification email opens another tab, finish signup and return to the original tab to review access. If you see only **Connected apps** or the request expires, start the connection again from your assistant and sign in with the same account. You don’t need another workspace.
 
+## Contractor workflows for Dryvn Pro MCP
+
+[Connect your assistant](#connect) and confirm the business name before you start. For these examples, use read access and ask for the answer in chat. Keep changes and customer messages for your own review.
+
+### Check overdue invoices after a partial payment
+
+A customer owes $825. How much should you follow up on today? Check the due dates before asking for the full balance.
+
+> Show unpaid invoices by customer. Include the invoice number, due date, payments and remaining balance. Separate overdue amounts from balances still within terms. Flag missing dates or incomplete payment records. Don’t change anything or send reminders.
+
+Here’s a fictional example as of December 20. All amounts are in Canadian dollars.
+
+| Invoice | Due | Billed | Paid | Remaining | Follow up today |
+| --- | --- | ---: | ---: | ---: | --- |
+| F-101 | Dec 10 | $1,200 | $800 | $400 | Yes |
+| F-102 | Dec 29 | $425 | $0 | $425 | No |
+| F-103 | Dec 15 | $750 | $750 | $0 | No |
+
+**$400 is overdue.** The other $425 is still within terms. Check the latest payment records before contacting the customer.
+
+> Write a short reminder here in chat for F-101 only. Mention the $800 payment and the $400 balance. Don’t save or send it.
+
+### Six more questions for the field and office
+
+| Task | Ask your assistant |
+| --- | --- |
+| Business management | Which active jobs, outstanding estimates and unpaid invoices need my attention today? Show the record behind each item. |
+| CRM and sales | Find the gate repair estimate. Draft a follow-up asking whether the customer wants to go ahead. Leave it in chat. |
+| Project management | Group open tasks by job. Flag tasks with no assigned crew member or due date. |
+| Crew scheduling | Show tomorrow’s jobs in time order. Flag overlapping crew assignments and missing start times. |
+| Workflow automation | Turn today’s open tasks into a handoff checklist grouped by crew. Show it here without changing the schedule. |
+| Construction and field service | Compare the fence job’s estimate and invoice line items. Is the gate listed on both? If the records don’t establish a match, show what I need to check. |
+
+If a field is unavailable, ask the assistant to mark it unknown. Check the job file before treating a missing line as unbilled work.
+
+### Feedback for developers
+
+Building an MCP client? Try the three fictional invoices above in a test workspace. Does your client keep the $425 out of the overdue total? [Tell us where the setup or calculation was unclear](mailto:support@dryvn.ca?subject=Dryvn%20MCP%20invoice%20example). Include the client name and a redacted result. Leave out customer data and sign-in details.
+
+[Dryvn Pro on MCP Toplist](https://mcptoplist.com/server/io.github.brentmelsom1005-max%2Fdryvn-pro)
+
 ## Create your first invoice
 
 Add a job in Dryvn Pro or choose an existing one. In **Invoices**, select **New invoice**, choose the job, enter the work and prices, then select **Create invoice**. Check the draft before sending it.
