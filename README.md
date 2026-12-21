@@ -1,18 +1,17 @@
-<img src="https://dryvn.ca/__l5e/assets-v1/38c120d2-2ee6-45a8-b28a-3639ae85c0fc/dryvn-avatar-512-white.png" width="82" height="82" alt="Dryvn AI">
+<!-- READY — PENDING LIVE GLAMA GREEN -->
+# Dryvn Pro MCP
 
-# Dryvn Pro — AI Business Management Software for Trades, Contractors & Small Businesses
+[![Dryvn Pro MCP connector](https://glama.ai/mcp/connectors/io.github.brentmelsom1005-max/dryvn-pro/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.brentmelsom1005-max/dryvn-pro)
 
-Stop losing money on forgotten extras, missed follow-ups and work that never made it onto an invoice.
+Dryvn Pro lets trades contractors use AI agents to check jobs, spot unpaid invoices and draft customer follow-ups from their business records.
 
-Dryvn Pro brings customers, estimates, jobs, crew scheduling, invoicing and business operations together in one place.
+[Watch ChatGPT check jobs and inventory](https://www.youtube.com/shorts/sGPKJAwpkXM) · [More Shorts](https://www.youtube.com/@MyDryvnAi/shorts) · [Quick start](#quick-start) · [95-tool reference](#tool-reference) · [Start a trial](https://www.mydryvnpro.com/signup)
 
-Connect your AI assistant through MCP and manage your business through everyday conversation.
+**Try one question before you leave the site.** “Compare the fence estimate with the invoice. Is the $425 gate on both? Show the matching lines and flag anything you can’t verify. Don’t change anything.”
 
-Built for contractors, tradespeople and small business owners who want their evenings and weekends back.
+If this helped you catch an extra, [open the repository](https://github.com/brentmelsom1005-max/dryvn-pro-mcp) and select **Star** to find it again.
 
-**Try Dryvn Pro free for 30 days. No credit card required.**
-
-[Dryvn.ca](https://www.dryvn.ca/)
+<!-- Demo GIF brief: docs/gate-check.gif, 10–12 s, 960×540, <= 4 MB. Use a fictional workspace. Show the question, matching estimate line, then missing invoice line and review prompt. No names, credentials or live sends. Add alt text and link the recording only after review. -->
 
 ## Connect your AI assistant through MCP
 
@@ -24,16 +23,7 @@ Before you leave the job site, ask *“Which estimates still need a follow-up?�
 
 *Dryvn Pro sample workspace. Your assistant uses its own chat interface.*
 
-## What to ask on a workday
-
-| When | Try this |
-| --- | --- |
-| Before dispatch | What jobs are scheduled today and which crew tasks are still open? |
-| After a site visit | Find the estimate for the gate repair. Draft a follow-up I can review. |
-| Before invoicing | List completed jobs and the invoices you can match to them. Flag anything uncertain. |
-| At the end of the week | Which invoices have an outstanding balance? Group them by customer. |
-
-## Connect
+## Quick start
 
 Dryvn Pro runs online. You do not need to download a ZIP or install software from this repository.
 
@@ -55,15 +45,70 @@ Dryvn Pro runs online. You do not need to download a ZIP or install software fro
 claude mcp add --transport http dryvn-pro https://api.dryvn.ca/mcp
 ```
 
-**Can read records but can’t save a change?** Check your role and the access you granted. If your assistant requested only read access, reconnect with write access only when you need it. Workspace approval rules still apply.
+### Client configuration
 
-Seeing `MCP_AUTH_REQUIRED` in a browser? Paste the address into your assistant’s connector settings.
+Merge the relevant entry into your existing configuration. Keep credentials out of the file. Restart or refresh the client, select Dryvn Pro and complete OAuth in the browser.
+
+**Claude Desktop** · `claude_desktop_config.json` for the optional bridge. Prefer Settings → Connectors → Add custom connector. Enter the HTTPS address above. For a desktop setup that only accepts local commands, the optional JSON below launches the third-party [mcp-remote bridge](https://github.com/geelen/mcp-remote) with Node.js. Review and approve the package before running it. Use one method.
+
+```json
+{
+  "mcpServers": {
+    "dryvn-pro": {
+      "command": "npx",
+      "args": ["mcp-remote", "https://api.dryvn.ca/mcp"]
+    }
+  }
+}
+```
+
+**Cursor** · `.cursor/mcp.json`
+
+```json
+{
+  "mcpServers": {
+    "dryvn-pro": { "url": "https://api.dryvn.ca/mcp" }
+  }
+}
+```
+
+**VS Code** · `.vscode/mcp.json`
+
+```json
+{
+  "servers": {
+    "dryvn-pro": { "type": "http", "url": "https://api.dryvn.ca/mcp" }
+  }
+}
+```
+
+**OpenAI Codex** · `~/.codex/config.toml`
+
+```toml
+[mcp_servers.dryvn-pro]
+url = "https://api.dryvn.ca/mcp"
+```
+
+```sh
+codex mcp login dryvn-pro
+```
+
+### OAuth and troubleshooting
+
+Start with read access. Check the selected business before consenting. Read access covers lookups and eligible previews. Saving a draft is a write. Decline write access unless your workflow needs it.
+
+| Symptom | Next step |
+| --- | --- |
+| 401 or sign-in expired | Use the client’s reconnect flow. Finish the browser prompt and return to the client. |
+| Connected, but missing tools | Check workspace, permissions and enabled features. Refresh the tool list. |
+| Request held for approval | Open Dryvn to review the original request. Do not resubmit it. |
+| Unclear whether a change succeeded | Check the original record and approval status before retrying. Never paste credentials into an issue. |
 
 **Already started signup from your assistant?** Keep the original Dryvn tab open. If your verification email opens another tab, finish signup and return to the original tab to review access. If you see only **Connected apps** or the request expires, start the connection again from your assistant and sign in with the same account. You don’t need another workspace.
 
 ## Contractor workflows for Dryvn Pro MCP
 
-[Connect your assistant](#connect) and confirm the business name before you start. For these examples, use read access and ask for the answer in chat. Keep changes and customer messages for your own review.
+[Connect your assistant](#quick-start) and confirm the business name before you start. For these examples, use read access and ask for the answer in chat. Keep changes and customer messages for your own review.
 
 ### Check overdue invoices after a partial payment
 
@@ -130,6 +175,141 @@ If a request fails, try one question at a time. If you asked Dryvn to save a cha
 
 
 [Privacy](https://www.dryvn.ca/privacy) · [Terms](https://www.dryvn.ca/terms) · [Dryvn AI Inc.](https://dryvn.ca/)
+
+## Tool reference
+
+This snapshot contains 95 definitions. Your client gets the subset enabled for your business, role and OAuth grant. Use `tools/list` for the current set.
+
+[Exact schemas and descriptions](docs/tools.json) · [Authority map](docs/authority.json)
+
+The compact JSON is 151,482 bytes in UTF-8. Client context use depends on how the client loads tools. Start with the group you need. For large result sets, ask for one page, date range or job at a time.
+
+The tables use titles from the reference manifest. All 55 reads and 11 previews carry `readOnlyHint: true`. All 29 writes carry `readOnlyHint: false`. **External** marks `openWorldHint` and **Destructive** marks `destructiveHint`. Other rows have both flags false. All 95 declare `idempotentHint: true`. Reuse the same request key where required. Check the outcome before retrying. The server enforces permissions independently of these hints.
+
+<details>
+<summary>Read-only · 55</summary>
+
+Look up records or status in the connected business.
+
+| Tool | Purpose | Flags |
+| --- | --- | --- |
+| `dryvn_get_calendar_connection` | Calendar connection health | — |
+| `dryvn_get_financial_summary` | Financial summary | — |
+| `dryvn_list_jobs` | List jobs | — |
+| `dryvn_list_invoices` | List invoices | — |
+| `dryvn_list_estimates` | List estimates | — |
+| `dryvn_list_customers` | List customers | — |
+| `dryvn_get_invoice` | Read an invoice | — |
+| `dryvn_get_quote` | Read a quote or estimate | — |
+| `dryvn_get_customer` | Read a customer | — |
+| `dryvn_get_job` | Read a job | — |
+| `dryvn_get_crew_state` | Read crew state | — |
+| `dryvn_get_time_summary` | Read recent time entries | — |
+| `dryvn_get_schedule` | Read schedule | — |
+| `dryvn_get_deal` | Read a deal | — |
+| `dryvn_get_lead` | Read a lead or inquiry | — |
+| `dryvn_get_profile` | Connected user and organizations | — |
+| `dryvn_get_financial_attention` | Overdue receivables needing attention | — |
+| `dryvn_get_open_obligations` | Open obligations and breached deadlines | — |
+| `dryvn_get_open_journeys` | Active follow-through journeys | — |
+| `dryvn_get_business_state` | Business operating pulse | — |
+| `dryvn_search_records` | Search business records | — |
+| `dryvn_get_task` | Read a business task | — |
+| `dryvn_list_tasks` | List business tasks | — |
+| `dryvn_get_cash_position` | Cash position | — |
+| `dryvn_get_payroll_obligations` | Payroll obligations | — |
+| `dryvn_get_payables` | Payables and recurring expenses | — |
+| `dryvn_get_inventory_reorder` | Inventory items at or below reorder level | — |
+| `dryvn_list_knowledge` | List knowledge base notes | — |
+| `dryvn_get_knowledge` | Read one knowledge base note | — |
+| `dryvn_list_playbooks` | List playbooks | — |
+| `dryvn_get_playbook` | Read one playbook | — |
+| `dryvn_list_vendors` | List vendors | — |
+| `dryvn_list_takeoffs` | List blueprint takeoffs | — |
+| `dryvn_get_takeoff` | Read one blueprint takeoff | — |
+| `dryvn_search_documents` | Search stored document readings | — |
+| `dryvn_list_capabilities` | List what this connection can do | — |
+| `dryvn_search_knowledge_records` | Search company knowledge records | — |
+| `dryvn_get_knowledge_record` | Read one company knowledge record with its history | — |
+| `dryvn_get_business_terminology` | Read this business's own names for things | — |
+| `dryvn_get_operational_stages` | Read the fixed job statuses and journey stages | — |
+| `dryvn_get_capability_configuration` | Read this business's capability configuration | — |
+| `dryvn_get_notification_preferences` | Read this business's notification preferences | — |
+| `dryvn_list_supplier_prices` | List current supplier prices | — |
+| `dryvn_get_supplier_price_history` | Read the price history of one supplier SKU | — |
+| `dryvn_get_estimate_vs_actual` | Compare a job's estimate with its recorded costs | — |
+| `dryvn_list_expenses` | List expenses | — |
+| `dryvn_list_payments` | List payments received | — |
+| `dryvn_get_customer_history` | Read a customer's work and invoice history | — |
+| `dryvn_list_job_crew` | List the crew assigned to a job | — |
+| `dryvn_get_safety_summary` | Read the safety summary | — |
+| `dryvn_list_site_inspections` | List site inspections | — |
+| `dryvn_list_corrective_actions` | List safety corrective actions | — |
+| `dryvn_list_deals` | List deals in the pipeline | — |
+| `dryvn_get_setup_kit` | Read the Dryvn setup kit | — |
+| `dryvn_get_setup_questions` | Read Dryvn's setup questions and which are answered | — |
+
+</details>
+
+<details>
+<summary>Proposal / draft · 11</summary>
+
+Prepare a preview. A separate save or send step may be required.
+
+| Tool | Purpose | Flags |
+| --- | --- | --- |
+| `dryvn_prepare_task` | Prepare a to-do task | — |
+| `dryvn_prepare_customer_update` | Prepare a customer update | — |
+| `dryvn_prepare_followup_plan` | Prepare a follow-up plan | — |
+| `dryvn_prepare_quote` | Prepare a quote | — |
+| `dryvn_prepare_schedule_change` | Prepare an appointment move | — |
+| `dryvn_prepare_cash_scenario` | Prepare a cash scenario | — |
+| `dryvn_prepare_knowledge_record` | Check a knowledge record before saving it | — |
+| `dryvn_prepare_supplier_prices` | Check a supplier price list before saving it | — |
+| `dryvn_prepare_estimate` | Prepare an estimate from a saved methodology | — |
+| `dryvn_prepare_purchase_order` | Prepare draft purchase orders | — |
+| `dryvn_prepare_business_setup` | Check setup answers before sending them | — |
+
+</details>
+
+<details>
+<summary>Mutating / destructive · 29</summary>
+
+Can persist changes or initiate an action. Review the target, amount and required approvals.
+
+| Tool | Purpose | Flags |
+| --- | --- | --- |
+| `dryvn_create_task` | Create a to-do task | — |
+| `dryvn_update_task` | Update a business task | — |
+| `dryvn_transition_task` | Change a business task status | Destructive |
+| `dryvn_create_quote` | Create a draft quote | — |
+| `dryvn_create_obligation` | Create a deadline obligation | External |
+| `dryvn_create_conversation_obligations` | Create deadline obligations from a conversation | — |
+| `dryvn_create_followup` | Schedule a personal follow-up reminder | External |
+| `dryvn_save_knowledge_record` | Propose a company knowledge record | — |
+| `dryvn_approve_knowledge_record` | Approve a company knowledge record (owner authority) | — |
+| `dryvn_retire_knowledge_record` | Retire a company knowledge record (owner authority) | — |
+| `dryvn_save_supplier_prices` | Propose supplier prices | — |
+| `dryvn_approve_supplier_prices` | Approve supplier prices (owner authority) | — |
+| `dryvn_create_purchase_order_draft` | Save a draft purchase order | — |
+| `dryvn_create_customer` | Add a customer record | — |
+| `dryvn_create_job` | Create a job for a customer | — |
+| `dryvn_create_invoice_draft` | Save a DRAFT invoice for a job | — |
+| `dryvn_record_expense` | Record an expense the business paid | — |
+| `dryvn_prepare_import` | Send customers to Dryvn's import review | — |
+| `dryvn_create_lead` | Create a lead | — |
+| `dryvn_change_lead_stage` | Change a lead stage | — |
+| `dryvn_log_crew_time` | Log crew time to a job | — |
+| `dryvn_create_change_order` | Create a proposed change order | — |
+| `dryvn_revise_quote` | Revise a quote | — |
+| `dryvn_apply_schedule_change` | Apply a prepared appointment move | External |
+| `dryvn_send_approved_quote` | Send an approved quote | External |
+| `dryvn_send_approved_customer_update` | Send an approved customer update | External |
+| `dryvn_request_change_order_approval` | Ask a customer to approve a change order | External |
+| `dryvn_record_change_order_decision` | Record a customer's change-order decision (owner authority) | Destructive |
+| `dryvn_submit_business_setup` | Send the setup answers to Dryvn for the owner to approve | — |
+
+</details>
 
 ## Directory links
 
