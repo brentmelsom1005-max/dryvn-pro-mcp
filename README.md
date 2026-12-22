@@ -1,6 +1,6 @@
 # Dryvn Pro MCP
 
-[![Dryvn Pro MCP connector](https://glama.ai/mcp/connectors/io.github.brentmelsom1005-max/dryvn-pro/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.brentmelsom1005-max/dryvn-pro)
+[![MCP Registry](https://img.shields.io/badge/MCP%20Registry-io.github.brentmelsom1005--max%2Fdryvn--pro-blue)](https://registry.modelcontextprotocol.io/v0/servers?search=io.github.brentmelsom1005-max%2Fdryvn-pro) [![Dryvn Pro MCP connector](https://glama.ai/mcp/connectors/io.github.brentmelsom1005-max/dryvn-pro/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.brentmelsom1005-max/dryvn-pro) [![30-day free trial](https://img.shields.io/badge/Free%20trial-30%20days%2C%20no%20card-2ea44f)](https://www.mydryvnpro.com/signup)
 
 Dryvn Pro lets trades contractors use AI agents to check jobs, spot unpaid invoices and draft customer follow-ups from their business records.
 
@@ -11,6 +11,26 @@ Dryvn Pro lets trades contractors use AI agents to check jobs, spot unpaid invoi
 If this helped you catch an extra, [open the repository](https://github.com/brentmelsom1005-max/dryvn-pro-mcp) and select **Star** to find it again.
 
 <!-- Demo GIF brief: docs/gate-check.gif, 10–12 s, 960×540, <= 4 MB. Use a fictional workspace. Show the question, matching estimate line, then missing invoice line and review prompt. No names, credentials or live sends. Add alt text and link the recording only after review. -->
+
+## Quick connect
+
+Dryvn Pro is business management software for trades. Its MCP server is hosted, so there is nothing to install.
+
+- Server URL: `https://api.dryvn.ca/mcp`
+- Transport: Streamable HTTP
+- Sign-in: OAuth with your Dryvn Pro account
+
+Claude Code:
+
+```sh
+claude mcp add --transport http dryvn-pro https://api.dryvn.ca/mcp
+```
+
+Then open `/mcp`, choose Dryvn Pro and sign in. For ChatGPT, see the steps at [dryvn.ca/connect](https://www.dryvn.ca/connect). Claude Desktop, Cursor, VS Code and Codex setups are under [Quick start](#quick-start) below.
+
+New to Dryvn Pro? [Start a free 30-day trial](https://www.mydryvnpro.com/signup). No card is required.
+
+If this repo is useful, star it at the top of the page so other contractors and developers can find it.
 
 ## Connect your AI assistant through MCP
 
