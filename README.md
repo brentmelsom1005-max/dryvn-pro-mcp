@@ -1,6 +1,6 @@
 # Dryvn Pro MCP
 
-[![MCP Registry](https://img.shields.io/badge/MCP%20Registry-io.github.brentmelsom1005--max%2Fdryvn--pro-blue)](https://registry.modelcontextprotocol.io/v0/servers?search=io.github.brentmelsom1005-max%2Fdryvn-pro) [![Dryvn Pro MCP connector](https://glama.ai/mcp/connectors/io.github.brentmelsom1005-max/dryvn-pro/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.brentmelsom1005-max/dryvn-pro) [![30-day free trial](https://img.shields.io/badge/Free%20trial-30%20days%2C%20no%20card-2ea44f)](https://www.mydryvnpro.com/signup)
+[![MCP Registry](https://img.shields.io/badge/MCP%20Registry-io.github.brentmelsom1005--max%2Fdryvn--pro-blue)](https://registry.modelcontextprotocol.io/v0/servers?search=io.github.brentmelsom1005-max%2Fdryvn-pro) [![Dryvn Pro MCP connector](https://glama.ai/mcp/connectors/io.github.brentmelsom1005-max/dryvn-pro/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.brentmelsom1005-max/dryvn-pro) [![30-day free trial](https://img.shields.io/badge/Free%20trial-30%20days%2C%20no%20card-2ea44f)](https://www.mydryvnpro.com/signup) [![TrustedMCP](https://trustedmcp.io/badge/s/fxsjmuubok7czwqllsvg.svg)](https://trustedmcp.io/l/fxsjmuubok7czwqllsvg)
 
 Dryvn Pro lets trades contractors use AI agents to check jobs, spot unpaid invoices and draft customer follow-ups from their business records.
 
@@ -355,4 +355,4 @@ Can persist changes or initiate an action. Review the target, amount and require
 
 ## Directory links
 
-[![Best MCP](https://bestmcp.it/badge/listed.svg)](https://bestmcp.it/) [![HookMCP](https://hookmcp.com/badge.svg)](https://hookmcp.com) [![TrustedMCP](https://trustedmcp.io/badge/s/fxsjmuubok7czwqllsvg.svg)](https://trustedmcp.io/l/fxsjmuubok7czwqllsvg) · [Glama connector](https://glama.ai/mcp/connectors/io.github.brentmelsom1005-max/dryvn-pro) · [AllMCPs](https://allmcps.com/mcp/dryvn-pro)
+[![Best MCP](https://bestmcp.it/badge/listed.svg)](https://bestmcp.it/) [![HookMCP](https://hookmcp.com/badge.svg)](https://hookmcp.com) · [Glama connector](https://glama.ai/mcp/connectors/io.github.brentmelsom1005-max/dryvn-pro) · [AllMCPs](https://allmcps.com/mcp/dryvn-pro)
