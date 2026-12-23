@@ -36,11 +36,34 @@ If this repo is useful, star it at the top of the page so other contractors and 
 
 Before you leave the job site, ask *“Which estimates still need a follow-up?”* Pick one and ask for a draft message. You can review the wording before you contact the customer.
 
-[Start a 30-day trial](https://www.mydryvnpro.com/signup) · [Sign in](https://www.mydryvnpro.com/) · [Watch the 9-second mobile demo](https://www.dryvn.ca/__l5e/assets-v1/17f9af75-d19e-49e3-b1c0-d9b53703099b/pro-dashboard-sample-workspace.mp4) · [Get help](https://www.dryvn.ca/contact) · [ToolIndex](https://toolindex.org/)
+[Start a 30-day trial](https://www.mydryvnpro.com/signup) · [Sign in](https://www.mydryvnpro.com/) · [Get help](https://www.dryvn.ca/contact) · [ToolIndex](https://toolindex.org/)
 
-[![Dryvn Pro sample workspace with active jobs and estimates](https://www.dryvn.ca/__l5e/assets-v1/fc76f5ab-5c24-4e46-90fa-2a328eca3321/dashboard-overview.webp)](https://www.dryvn.ca/__l5e/assets-v1/17f9af75-d19e-49e3-b1c0-d9b53703099b/pro-dashboard-sample-workspace.mp4)
+![Ask Dryvn finding estimates that need a follow-up and drafting an unsent message](docs/images/ask-chat.png)
 
-*Dryvn Pro sample workspace. Your assistant uses its own chat interface.*
+*Sample workspace with made-up data. This is Ask inside Dryvn Pro; your own AI uses its own chat.*
+
+## What Dryvn is
+
+Talk to Dryvn. It handles more of the routine work around your business and brings you in when your decision is actually needed. Dryvn Pro is the plan for job-based businesses: jobs, estimates, invoices, schedule and crew in one place, with a chat that does the work.
+
+Ask in plain words: who owes you money, what's on tomorrow, which estimates need a follow-up. Dryvn answers from your own records and drafts the next step. Nothing goes to a customer until you approve it.
+
+Already use Claude or ChatGPT? Connect it to Dryvn Pro. Your AI reads the same jobs and invoices you see in the dashboard, and it only gets the access you give it.
+
+| Home: today's decisions wait for your yes | On a phone |
+|---|---|
+| ![Dryvn Pro home with two decisions waiting for Approve or Decline](docs/images/home.png) | ![Ask Dryvn on a phone](docs/images/phone.png) |
+
+### What's new
+
+- One continuous Ask chat. Ask, follow up and keep going in one conversation. Recents can be renamed, archived, deleted with a way back, and sorted into your own folders.
+- A setup kit for your own AI: a guided setup interview, Import for your customer list, and the rules your AI follows.
+- Connect your own AI from Settings in Dryvn Pro.
+<!-- WHATSNEW-TOOLS: add the next line only once the API release with the clearer tool wording is live:
+- Clearer tool descriptions, so your AI picks the right tool first.
+-->
+
+Price: see [dryvn.ca/pricing](https://www.dryvn.ca/pricing), or Billing inside Dryvn Pro.
 
 ## Quick start
 
