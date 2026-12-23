@@ -2,8 +2,8 @@
   "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
   "name": "io.github.brentmelsom1005-max/dryvn-pro",
   "title": "Dryvn Pro",
-  "description": "AI business management software for trades, contractors and small businesses. Connect via MCP.",
-  "version": "1.0.2",
+  "description": "Talk to Dryvn. It handles routine work for your trades business and brings you in to decide.",
+  "version": "1.0.3",
   "websiteUrl": "https://dryvn.ca/",
   "repository": {
     "url": "https://github.com/brentmelsom1005-max/dryvn-pro-mcp",
