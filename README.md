@@ -226,7 +226,7 @@ The connector groups many actions into a shorter list of tools, where a `kind` i
 
 The compact JSON is 151,482 bytes in UTF-8. Client context use depends on how the client loads tools. Start with the group you need. For large result sets, ask for one page, date range or job at a time.
 
-The tables use titles from the reference manifest. All reads and previews carry `readOnlyHint: true`. All writes carry `readOnlyHint: false`. **External** marks `openWorldHint` and **Destructive** marks `destructiveHint`. Other rows have both flags false. All 95 declare `idempotentHint: true`. Reuse the same request key where required. Check the outcome before retrying. The server enforces permissions independently of these hints.
+The tables use titles from the reference manifest. All reads and previews carry `readOnlyHint: true`. All writes carry `readOnlyHint: false`. **External** marks `openWorldHint` and **Destructive** marks `destructiveHint`. Other rows have both flags false. All declare `idempotentHint: true`. Reuse the same request key where required. Check the outcome before retrying. The server enforces permissions independently of these hints.
 
 <details>
 <summary>Read-only</summary>
