@@ -4,7 +4,7 @@
 
 Dryvn Pro lets trades contractors use AI agents to check jobs, spot unpaid invoices and draft customer follow-ups from their business records.
 
-[Watch ChatGPT check jobs and inventory](https://www.youtube.com/shorts/sGPKJAwpkXM) · [More Shorts](https://www.youtube.com/@MyDryvnAi/shorts) · [Quick start](#quick-start) · [95-tool reference](#tool-reference) · [Start a trial](https://www.mydryvnpro.com/signup)
+[Watch ChatGPT check jobs and inventory](https://www.youtube.com/shorts/sGPKJAwpkXM) · [More Shorts](https://www.youtube.com/@MyDryvnAi/shorts) · [Quick start](#quick-start) · [Tool reference](#tool-reference) · [Start a trial](https://www.mydryvnpro.com/signup)
 
 **Try one question before you leave the site.** “Compare the fence estimate with the invoice. Is the $425 gate on both? Show the matching lines and flag anything you can’t verify. Don’t change anything.”
 
@@ -220,16 +220,16 @@ If a request fails, try one question at a time. If you asked Dryvn to save a cha
 
 ## Tool reference
 
-This snapshot contains 95 definitions. Your client gets the subset enabled for your business, role and OAuth grant. Use `tools/list` for the current set.
+The connector groups many actions into a shorter list of tools, where a `kind` input picks the action. The reference below is a snapshot of the individual actions under their own names. Your client gets the subset enabled for your business, role and OAuth grant. Use `tools/list` for the current set.
 
 [Exact schemas and descriptions](docs/tools.json) · [Authority map](docs/authority.json)
 
 The compact JSON is 151,482 bytes in UTF-8. Client context use depends on how the client loads tools. Start with the group you need. For large result sets, ask for one page, date range or job at a time.
 
-The tables use titles from the reference manifest. All 55 reads and 11 previews carry `readOnlyHint: true`. All 29 writes carry `readOnlyHint: false`. **External** marks `openWorldHint` and **Destructive** marks `destructiveHint`. Other rows have both flags false. All 95 declare `idempotentHint: true`. Reuse the same request key where required. Check the outcome before retrying. The server enforces permissions independently of these hints.
+The tables use titles from the reference manifest. All reads and previews carry `readOnlyHint: true`. All writes carry `readOnlyHint: false`. **External** marks `openWorldHint` and **Destructive** marks `destructiveHint`. Other rows have both flags false. All 95 declare `idempotentHint: true`. Reuse the same request key where required. Check the outcome before retrying. The server enforces permissions independently of these hints.
 
 <details>
-<summary>Read-only · 55</summary>
+<summary>Read-only</summary>
 
 Look up records or status in the connected business.
 
@@ -294,7 +294,7 @@ Look up records or status in the connected business.
 </details>
 
 <details>
-<summary>Proposal / draft · 11</summary>
+<summary>Proposal / draft</summary>
 
 Prepare a preview. A separate save or send step may be required.
 
@@ -315,7 +315,7 @@ Prepare a preview. A separate save or send step may be required.
 </details>
 
 <details>
-<summary>Mutating / destructive · 29</summary>
+<summary>Mutating / destructive</summary>
 
 Can persist changes or initiate an action. Review the target, amount and required approvals.
 
