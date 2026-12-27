@@ -1,0 +1,14 @@
+{
+  "name": "dryvn-pro",
+  "displayName": "Dryvn Pro",
+  "version": "1.0.0",
+  "description": "Business management and coordination system for trades, small business and contractors.",
+  "author": {
+    "name": "Dryvn AI Inc.",
+    "email": "support@dryvn.ca",
+    "url": "https://www.dryvn.ca"
+  },
+  "homepage": "https://www.dryvn.ca/connect",
+  "license": "MIT",
+  "privacyPolicyUrl": "https://www.dryvn.ca/privacy"
+}
